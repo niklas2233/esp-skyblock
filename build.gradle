@@ -26,5 +26,8 @@ subprojects {
 project(':playerapi') { version = '2.1.0+26.3' }
 project(':esp') {
 	version = '1.2.1+26.3'
-	dependencies { implementation project(':playerapi') }
+	dependencies {
+		implementation project(':playerapi')
+		include project(':playerapi') // ship PlayerAPI inside the ESP jar
+	}
 }

@@ -6,7 +6,7 @@ Original mods by **NoName_**, licensed LGPL-3. The upstream repositories (`nonam
 
 ## Install
 
-Put both jars in `mods`, along with Fabric API for 26.3. Needs Fabric Loader 0.19.3+ and Java 25. Open the config with `/esp`.
+Put the ESP jar in `mods`, along with Fabric API for 26.3. PlayerAPI is bundled inside it, so remove any separate PlayerAPI jar. Needs Fabric Loader 0.19.3+ and Java 25. Open the config with `/esp`.
 
 Highlighting mods can break server rules. Use at your own risk.
 
@@ -18,7 +18,7 @@ With JDK 25:
 ./gradlew build
 ```
 
-Jars are written to `esp/build/libs` and `playerapi/build/libs`.
+The mod is written to `esp/build/libs`. A standalone PlayerAPI jar is also written to `playerapi/build/libs`, for other mods that need it.
 
 ## Changes from the 26.2 releases (December 2026)
 
