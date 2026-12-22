@@ -20,9 +20,16 @@ subprojects {
 		options.release = 25
 		options.encoding = 'UTF-8'
 	}
+
+	processResources {
+		// Mod version without the +<minecraft> suffix, as the update checker expects.
+		def modVersion = providers.provider { project.version.toString().split('\\+')[0] }
+		inputs.property 'version', modVersion
+		filesMatching('fabric.mod.json') { expand version: modVersion.get() }
+	}
 }
 
-// Jar names only: fabric.mod.json keeps the upstream version the update checker parses.
+// <mod version>+<minecraft version>
 project(':playerapi') { version = '2.1.0+26.3' }
 project(':esp') {
 	version = '1.2.1+26.3'

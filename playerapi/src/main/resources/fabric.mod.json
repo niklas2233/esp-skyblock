@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "playerapi",
-  "version": "2.1.0",
+  "version": "${version}",
   "name": "PlayerAPI",
   "description": "Client-side player action and information API for Fabric mods.",
   "authors": ["NoName_"],
