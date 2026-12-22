@@ -20,13 +20,6 @@ With JDK 25:
 
 The mod is written to `esp/build/libs`. A standalone PlayerAPI jar is also written to `playerapi/build/libs`, for other mods that need it.
 
-## Release a new version
-
-1. Set the `esp` version in `build.gradle`, e.g. `1.2.2+26.3`, then commit and push.
-2. Push the matching tag: `git tag v1.2.2+26.3 && git push origin v1.2.2+26.3`
-
-The workflow builds the mod and publishes a release with the jar. It fails if the tag and version differ.
-
 ## Changes from the 26.2 releases (December 2026)
 
 **ESP:** Minecraft version requirement only.
