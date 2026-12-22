@@ -1,0 +1,30 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version '1.20.2' apply false
+}
+
+subprojects {
+	apply plugin: 'net.fabricmc.fabric-loom'
+
+	repositories {
+		maven { url = 'https://maven.terraformersmc.com/releases/' }
+	}
+
+	dependencies {
+		minecraft 'com.mojang:minecraft:26.3'
+		implementation 'net.fabricmc:fabric-loader:0.20.1'
+		implementation 'net.fabricmc.fabric-api:fabric-api:0.170.0+26.3'
+		compileOnly('com.terraformersmc:modmenu:21.0.3') { transitive = false }
+	}
+
+	tasks.withType(JavaCompile).configureEach {
+		options.release = 25
+		options.encoding = 'UTF-8'
+	}
+}
+
+// Jar names only: fabric.mod.json keeps the upstream version the update checker parses.
+project(':playerapi') { version = '2.1.0+26.3' }
+project(':esp') {
+	version = '1.2.1+26.3'
+	dependencies { implementation project(':playerapi') }
+}

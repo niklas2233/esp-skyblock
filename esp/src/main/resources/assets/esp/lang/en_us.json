@@ -1,0 +1,11 @@
+{
+  "key.category.esp.category": "ESP",
+
+  "key.esp.toggle": "Toggle ESP (global)",
+  "key.esp.config": "Open Config",
+  "key.esp.mob_esp": "Toggle Mob ESP",
+  "key.esp.mob_type_esp": "Toggle Mob Type ESP",
+  "key.esp.block_esp": "Toggle Block ESP",
+  "key.esp.gemstone_esp": "Toggle Gemstone ESP",
+  "key.esp.safari_esp": "Toggle Safari ESP"
+}

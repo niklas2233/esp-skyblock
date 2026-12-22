@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "esp",
+  "version": "1.2.1",
+  "name": "ESP",
+  "description": "Label-based entity highlighting. Scans nearby floating text for configured patterns and outlines the matching mob.",
+  "authors": ["NoName_"],
+  "license": "LGPL-3",
+  "icon": "assets/icon.png",
+  "contact": {
+    "sources": "https://github.com/noname-mods/ESP"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.esp.EspMod"],
+    "modmenu": ["com.esp.modmenu.EspModMenuPlugin"]
+  },
+  "mixins": ["esp.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "playerapi": ">=2.1.0"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

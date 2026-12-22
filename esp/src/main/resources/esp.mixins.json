@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.esp.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "EntityGlowMixin",
+    "EntityTeamColorMixin",
+    "ClientPacketListenerMixin",
+    "ChatMineshaftMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

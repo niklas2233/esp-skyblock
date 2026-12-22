@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "playerapi",
+  "version": "2.1.0",
+  "name": "PlayerAPI",
+  "description": "Client-side player action and information API for Fabric mods.",
+  "authors": ["NoName_"],
+  "license": "LGPL-3",
+  "icon": "assets/playerapi/icon.png",
+  "contact": {
+    "sources": "https://github.com/noname-mods/PlayerAPI"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.playerapi.PlayerAPIMod"],
+    "modmenu": ["com.playerapi.modmenu.PlayerAPIModMenuPlugin"]
+  },
+  "mixins": ["playerapi.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

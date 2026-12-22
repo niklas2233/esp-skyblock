@@ -1,0 +1,5 @@
+{
+  "key.playerapi.keybinds": "PlayerAPI (Debug)",
+  "key.playerapi.dump_item": "Dump Item (debug)",
+  "key.playerapi.dump_labels": "Dump Labels (debug)"
+}

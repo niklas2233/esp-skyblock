@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "com.playerapi.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractContainerScreenAccessor",
+    "ChatCopyMixin",
+    "InputAccessor",
+    "KeyBindingAccessor",
+    "KeyboardInputMixin",
+    "MinecraftClientAttackMixin",
+    "MinecraftClientUseMixin",
+    "MouseInputMixin",
+    "MovementInputMixin",
+    "PacketReceiveMixin",
+    "ParticleSpawnMixin",
+    "PlayerInventoryAccessor",
+    "PlayerTabOverlayAccessor",
+    "SoundPlayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
